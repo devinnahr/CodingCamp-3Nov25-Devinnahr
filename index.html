@@ -1,22 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Mini Project RevoU | devinnahr</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devinna | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <!--header-->
-    <header> </header>
+<body class="bg-gray-50 text-gray-800 font-sans">
 
-    <!--Main Content-->
-    <main> </main>
+  <!-- Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-10">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-indigo-600">Devinnahr</h1>
+      <ul class="flex space-x-6 text-lg">
+        <li><a href="index.html" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="about.html" class="hover:text-indigo-600">About</a></li>
+        <li><a href="projects.html" class="hover:text-indigo-600">Projects</a></li>
+        <li><a href="skills.html" class="hover:text-indigo-600">Skills</a></li>
+        <li><a href="message-us.html" class="hover:text-indigo-600">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!--Footer-->
-    <footer> </footer>
+  <!-- Hero Section -->
+  <section class="container mx-auto flex flex-col md:flex-row items-center justify-between py-20 px-6">
+    <div class="text-center md:text-left">
+      <h2 class="text-4xl font-bold mb-4">Hi, I'm <span class="text-indigo-600">Devinna Hari Risnawati</span></h2>
+      <p class="text-lg mb-6">I'm a passionate <b>Web Developer</b> who loves building modern and responsive websites.</p>
+      <a href="projects.html" class="bg-indigo-600 text-white px-6 py-3 rounded-full hover:bg-indigo-700 transition">View My Work</a>
+    </div>
+    <img src="img/devinnaprofil2.jpg" alt="Profile" class="w-64 h-64 rounded-full mt-10 md:mt-0 shadow-lg object-cover">
+  </section>
 
-    <!--Js External-->
-    <script src="js/script.js"></script>
+  <footer class="text-center py-6 border-t mt-10 text-gray-500">
+    © 2025 Devinnahr. All rights reserved.
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
